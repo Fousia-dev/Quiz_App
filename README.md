@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Python Quiz Web Application
 
 ## Objective
@@ -37,3 +38,7 @@
 - HTML templates
 - CSS files
 - README documentation
+=======
+# Quiz_App
+A web-based quiz application using Python and Flask that allows users to answer multiple-choice questions and receive a score at the end.
+>>>>>>> ca6672a177372a92cbaf09f063acd52c90c94589
