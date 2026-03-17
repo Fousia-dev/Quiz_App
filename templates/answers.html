@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Answer Key</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Answer Key</h1>
+
+{% for q in questions %}
+
+<p><b>{{loop.index}}. {{q.q}}</b></p>
+
+<p style="color:green">Correct Answer : {{q.answer}}</p>
+
+<hr>
+
+{% endfor %}
+
+<a href="/">
+<button>Back to Home</button>
+</a>
+
+</div>
+
+</body>
+</html>

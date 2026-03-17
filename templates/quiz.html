@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Python Quiz</h1>
+
+    <!-- Progress -->
+    <h3>Question {{ index }} of {{ total }}</h3>
+
+    <div class="progress-container">
+        <div id="progress-bar" style="width: {{ (index/total)*100 }}%;"></div>
+    </div>
+
+    <!-- Question Form -->
+    <form method="POST">
+
+        <div class="question">
+            <p><b>{{ q.q }}</b></p>
+
+            {% for opt in q.options %}
+            <div class="option">
+                <label>
+                    <input type="radio" name="answer" value="{{ opt }}" required>
+                    {{ opt }}
+                </label>
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- Buttons -->
+        <div style="margin-top:20px;">
+
+            {% if index > 1 %}
+            <button type="button" onclick="history.back()">Previous</button>
+            {% endif %}
+
+            <button type="submit">
+                {% if index == total %}
+                    Submit
+                {% else %}
+                    Next
+                {% endif %}
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>

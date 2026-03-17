@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quiz Login</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Python Quiz Application</h1>
+
+<form action="/quiz" method="get">
+
+<input type="text" name="username" placeholder="Enter your name" required
+style="padding:10px;width:60%;border-radius:5px;border:1px solid #ccc;">
+
+<br>
+
+<button type="submit">Start Quiz</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
